@@ -1,0 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Gilda+Display&display=swap');
+@import "tailwindcss";
+* {
+  font-family: "Gilda Display", serif;
+}
